@@ -22,3 +22,4 @@
 - ¿Qué instrucciones tienes que ejecutar en tu terminal del proyecto para integrar los nuevos cambios remotos en tu repositorio local? Investiga los comandos git necesarios para resolver el conflicto.
 
 - Entrega la URL del repositorio; y el texto generado tras ejecutar el comando `git log` en tu proyecto. 
+Proyecto TTAD - Análisis de ventas realizado en Python.
