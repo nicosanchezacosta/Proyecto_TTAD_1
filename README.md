@@ -23,3 +23,5 @@ if entrega["estado"] == "completada":
 ```
 
 Gracias por el tiempo y por leer esta nota.
+
+Proyecto TTAD - Ejercicio de integración de cambios remotos.
